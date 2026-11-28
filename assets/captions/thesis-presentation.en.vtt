@@ -1,0 +1,404 @@
+WEBVTT
+
+00:00:00.240 --> 00:00:03.910
+Hi everyone, my name is Violet, and I'd
+like to tell you about my thesis.
+
+00:00:04.640 --> 00:00:08.100
+So just for some background, Stanford has
+a lab dedicated to research on areas
+
+00:00:08.100 --> 00:00:11.710
+including VR, virtual reality, and MR,
+mixed reality.
+
+00:00:12.240 --> 00:00:15.800
+And the lab is trying to find out how we
+can use this technology to improve the
+
+00:00:15.800 --> 00:00:18.130
+ways that we learn and communicate with
+each other.
+
+00:00:18.660 --> 00:00:22.090
+So I'd like to start with some big
+questions in VR research.
+
+00:00:22.240 --> 00:00:26.360
+We know these questions are important, but
+it's just not possible to answer them
+
+00:00:26.360 --> 00:00:31.840
+currently. And the first is, what if
+interacting with avatars was as natural as
+
+00:00:31.840 --> 00:00:33.530
+interacting with a real person?
+
+00:00:35.040 --> 00:00:40.340
+And, you know, we want to study how people
+interact with avatars, but would you
+
+00:00:40.340 --> 00:00:45.340
+interact with an avatar the same way as
+you would interact with your friend if the
+
+00:00:45.340 --> 00:00:46.590
+avatar looked like this?
+
+00:00:47.380 --> 00:00:48.130
+Or this?
+
+00:00:48.760 --> 00:00:49.830
+Or what about this guy?
+
+00:00:50.820 --> 00:00:55.340
+If you want an avatar that looks better
+than this, you have to take photographs of
+
+00:00:55.340 --> 00:00:59.580
+each participant ahead of time and spend
+days to make something that kind of
+
+00:00:59.580 --> 00:01:03.180
+resembles them. So no one has been able to
+study large numbers of people in quick
+
+00:01:03.180 --> 00:01:07.880
+succession using avatars that are number
+one realistic and number two actually look
+
+00:01:07.880 --> 00:01:08.630
+like them.
+
+00:01:09.320 --> 00:01:12.110
+And the second thing is behavioral
+realism.
+
+00:01:12.400 --> 00:01:15.460
+So even if your avatar looks like you,
+that isn't quite enough.
+
+00:01:15.460 --> 00:01:16.730
+It should look where you look.
+
+00:01:17.000 --> 00:01:18.710
+It should smile how you smile.
+
+00:01:18.780 --> 00:01:20.070
+It should wave how you wave.
+
+00:01:20.480 --> 00:01:23.440
+And we know that all of these things
+increase presence, which is the amount
+
+00:01:23.440 --> 00:01:26.130
+that you feel like you're really there
+interacting with someone else.
+
+00:01:26.300 --> 00:01:31.120
+But you need eye tracking glasses or
+cameras on the face or trackers on your
+
+00:01:31.120 --> 00:01:35.260
+limbs and everything you add means more
+and more confounds or unplanned factors
+
+00:01:35.260 --> 00:01:36.550
+influencing your variables.
+
+00:01:36.960 --> 00:01:41.290
+So our second big question is, how does
+spatiality itself impact conversation?
+
+00:01:41.680 --> 00:01:45.230
+And if you're like me, if you're my age,
+you remember going to high school on Zoom,
+
+00:01:45.920 --> 00:01:48.310
+and research has discovered something
+called Zoom fatigue.
+
+00:01:49.040 --> 00:01:52.980
+So basically, communicating with people
+through that little grid on a window on
+
+00:01:52.980 --> 00:01:58.060
+your laptop can lead to slowed brain
+activity, rapid exhaustion, shorter
+
+00:01:58.060 --> 00:02:01.810
+attention spans, conformity, social
+anxiety, you get the picture.
+
+00:02:02.780 --> 00:02:07.080
+And we know that making calls more spatial
+or having people more related in space
+
+00:02:07.080 --> 00:02:11.140
+like they are in real life can help
+alleviate Zoom fatigue, but you still
+
+00:02:11.140 --> 00:02:12.670
+can't look away from your laptop.
+
+00:02:13.600 --> 00:02:15.010
+So this is where VR comes in.
+
+00:02:15.220 --> 00:02:19.340
+Now you can have a meeting that's truly as
+spatial as being face-to-face, but from
+
+00:02:19.340 --> 00:02:21.410
+these two pictures you can already see the
+problem.
+
+00:02:21.840 --> 00:02:26.230
+Looking at real people in a Zoom is very
+different from looking at these people,
+
+00:02:26.240 --> 00:02:31.700
+these avatars, or looking at Mark over
+here, and we can't study true spatiality
+
+00:02:31.700 --> 00:02:33.990
+without making this mixed realism, a
+confound.
+
+00:02:35.040 --> 00:02:39.130
+Now our third big question is, how does MR
+differ from VR?
+
+00:02:39.940 --> 00:02:43.200
+So common ground theory says that the
+information and knowledge we share with
+
+00:02:43.200 --> 00:02:46.640
+each other allows us to build stronger
+relationships with better quality
+
+00:02:46.640 --> 00:02:50.980
+communication. And one way to get this
+common ground with people in a call is to
+
+00:02:50.980 --> 00:02:55.260
+share a space, like how we all right now
+can see that this is a picture of Main
+
+00:02:55.260 --> 00:02:59.920
+Quad, or we can look around the room that
+we're in and talk about things in the
+
+00:02:59.920 --> 00:03:00.670
+room.
+
+00:03:00.880 --> 00:03:06.280
+But how does that differ if you're seeing
+MR pass-through of some environment that's
+
+00:03:06.280 --> 00:03:10.670
+actually around you, or VR reconstruction,
+a virtual environment?
+
+00:03:11.180 --> 00:03:15.320
+The problem is that the difference in
+quality here between MR and VR means, in
+
+00:03:15.320 --> 00:03:18.190
+research terms, you're basically comparing
+apples to oranges.
+
+00:03:18.900 --> 00:03:23.040
+So we're here with these three
+unanswerable questions, and it would be an
+
+00:03:23.040 --> 00:03:28.500
+incredible first for VR research if we
+could have a rigorous group study that's
+
+00:03:28.500 --> 00:03:32.450
+high powered with any of these three
+things, photorealistic avatars,
+
+00:03:33.360 --> 00:03:38.200
+a way to isolate spatiality with no
+confounds, or even just comparable
+
+00:03:38.200 --> 00:03:40.330
+fidelity across MR and VR.
+
+00:03:41.540 --> 00:03:45.110
+So as it turns out, I actually lied to you
+earlier.
+
+00:03:45.420 --> 00:03:49.540
+I said these were unanswerable questions,
+they're actually answerable questions, and
+
+00:03:49.540 --> 00:03:53.060
+the way that we're answering some of them,
+we're beginning to answer them, is through
+
+00:03:53.060 --> 00:03:57.900
+my thesis. So I've developed a study which
+has enabled us to have all three of those
+
+00:03:57.900 --> 00:03:58.650
+things,
+
+00:03:59.180 --> 00:04:00.750
+which is a first in this field.
+
+00:04:01.220 --> 00:04:07.100
+So I recruited about 150 people in groups
+of two to four, and I developed a pipeline
+
+00:04:07.100 --> 00:04:13.040
+to get them from here, number one, to
+there, number 14, in
+
+00:04:13.040 --> 00:04:17.020
+about an hour. And I ran all the groups
+myself across both winter and spring
+
+00:04:17.020 --> 00:04:17.770
+quarters.
+
+00:04:18.800 --> 00:04:22.280
+And just to take a look at some of the
+data we have to work with on how I
+
+00:04:22.280 --> 00:04:23.950
+achieved it, and what we're using it for.
+
+00:04:25.360 --> 00:04:29.300
+You can see that everything that's green
+has already been analyzed, and everything
+
+00:04:29.300 --> 00:04:32.860
+that's yellow is being processed for the
+paper that will be published by the end of
+
+00:04:32.860 --> 00:04:33.610
+the summer.
+
+00:04:34.660 --> 00:04:39.360
+We've got questionnaires, face attention,
+that's how many faces they're seeing, gaze
+
+00:04:39.360 --> 00:04:43.280
+data that's what it is exactly they're
+looking at, conversational data that's
+
+00:04:43.280 --> 00:04:45.930
+what they were talking about during the
+study.
+
+00:04:46.000 --> 00:04:49.580
+and body motion data. That's how they were
+moving their limbs and heads and things
+
+00:04:49.580 --> 00:04:50.850
+like that during the study.
+
+00:04:52.240 --> 00:04:55.280
+And while we're still expecting some great
+findings from the data that's still being
+
+00:04:55.280 --> 00:04:58.790
+processed, we do have some highlights from
+what we've found so far.
+
+00:04:59.980 --> 00:05:03.960
+So here from the questionnaire results we
+can see that spatiality makes no
+
+00:05:03.960 --> 00:05:08.150
+significant difference on much of what we
+were looking at.
+
+00:05:09.320 --> 00:05:12.560
+And that really goes against everything
+that the current literature has been
+
+00:05:12.560 --> 00:05:15.570
+pointing to, and we need to do more work
+to find out why that is.
+
+00:05:15.780 --> 00:05:19.460
+But it was quite surprising for us to
+find, because we were expecting there to
+
+00:05:19.460 --> 00:05:21.670
+be a significant difference there.
+
+00:05:22.400 --> 00:05:26.860
+And a working hypothesis might be that the
+high-fidelity avatars we're using are so
+
+00:05:26.860 --> 00:05:29.790
+impactful that nothing else makes a
+noticeable difference.
+
+00:05:31.120 --> 00:05:35.200
+And as you can see, group size isn't even
+something that we intended to vary, but it
+
+00:05:35.200 --> 00:05:39.860
+turns out that it's quite significant for
+group dynamics in these conversations, so
+
+00:05:39.860 --> 00:05:43.790
+that's definitely something that we want
+to take a look at more in detail later on.
+
+00:05:44.560 --> 00:05:49.100
+And as for the face attention results that
+we have, The precise gaze data will give
+
+00:05:49.100 --> 00:05:53.160
+us more information on this later on, but
+for now, the conclusions are that
+
+00:05:53.160 --> 00:05:57.630
+spatiality actually results in paying less
+attention to others.
+
+00:05:58.640 --> 00:06:02.560
+You might think that because you're seeing
+people are spaced out, you're going to be
+
+00:06:02.560 --> 00:06:07.900
+paying more attention. That doesn't seem
+to be the case, and also that being in a
+
+00:06:07.900 --> 00:06:13.220
+shared VR environment actually leads to
+looking around at things that aren't
+
+00:06:13.220 --> 00:06:14.780
+people more often.
+
+00:06:14.780 --> 00:06:18.230
+and so you might think that VR is a great
+way to introduce common ground.
+
+00:06:18.880 --> 00:06:23.200
+And it is common ground, but it seems like
+the common effect that it's having is that
+
+00:06:23.200 --> 00:06:26.030
+it distracts people from paying attention
+to each other.
+
+00:06:26.760 --> 00:06:32.240
+So that's just a very brief overview of my
+study of the work that I've done for the
+
+00:06:32.240 --> 00:06:35.870
+thesis and some of the preliminary results
+that we have.
+
+00:06:36.640 --> 00:06:39.390
+So thank you, and I think I have about two
+minutes for questions.

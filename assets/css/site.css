@@ -191,6 +191,7 @@ button[aria-pressed="true"] { box-shadow: inset .3rem 0 var(--lavender); }
 .case-photo, .callout-box { margin-block: 1.5rem; }
 .callout-box blockquote, .favorite-value { font-family: var(--serif); }
 .project-nav-footer { border-top: var(--line); padding-block: 1.5rem; }
+.project-nav-footer a { overflow-wrap: anywhere; }
 .project-nav-footer a:last-child { text-align: right; }
 .the-party-study .case-hero { margin-block: 1.5rem; padding: var(--section-space); }
 .embed-grid { display: grid; grid-template-columns: repeat(auto-fit,minmax(min(24rem,100%),1fr)); gap: 1.5rem; align-items: start; }
@@ -246,6 +247,10 @@ audio { width: 100%; margin-top: 1rem; }
   .contact-intro { display: block; }
   .contact-art { width: 9.5rem; margin: 1rem auto 0; }
   .contact-card { flex-direction: column; align-items: flex-start; }
+}
+@media screen and (max-width: 360px) {
+  .project-nav-footer { gap: 1rem; }
+  .project-nav-footer a { font-size: 1.25rem; }
 }
 
 @page { size: letter; margin: .65in; }
